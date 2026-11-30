@@ -16,6 +16,8 @@ existing_ko = {
     "hyperframes": "HTML/CSS 애니메이션을 MP4 비디오로 정밀 렌더링하는 HyperFrames 영상 제작 코어 스킬입니다.",
     "hyperframes-cli": "HyperFrames 프로젝트 스캐폴딩, 프레임 점검, 타임라인 편집, 프리뷰 및 렌더링 CLI 도구입니다.",
     "hyperframes-registry": "편집 가능한 소스 형태로 바로 가져다 쓸 수 있는 약 450개 HyperFrames 비디오 블록·컴포넌트 레지스트리입니다.",
+    "suno-engineer": "Suno AI 최신 모델(v6 계열) 스타일 프롬프트 설계, 보컬·구조 태그([Verse], [Chorus], Performance Cues) 및 음원 품질 최적화 전문 스킬입니다.",
+    "suno_daily_english_mv": "영어 신곡 작곡(남성·여성·혼성 듀엣 자동 로테이션)부터 Suno 브라우저 음원 자동 생성, 한·영 이중 자막 MV 렌더링, 유튜브 일일 업로드까지 실행하는 자동화 스킬입니다.",
 }
 if EXISTING_JS.exists():
     raw = EXISTING_JS.read_text(encoding="utf-8")
@@ -71,6 +73,8 @@ CUSTOM_CATEGORIES = {
     "image_processing": "문서·파일·미디어",
     "audio_processing": "문서·파일·미디어",
     "ai_music_video_pipeline": "문서·파일·미디어",
+    "suno-engineer": "문서·파일·미디어",
+    "suno_daily_english_mv": "문서·파일·미디어",
     "hyperframes": "문서·파일·미디어",
     "hyperframes-cli": "문서·파일·미디어",
     "hyperframes-registry": "문서·파일·미디어",

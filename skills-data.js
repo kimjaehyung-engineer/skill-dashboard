@@ -1190,6 +1190,38 @@ window.SKILLS_DATA = [
     "issues": []
   },
   {
+    "id": "custom:suno-engineer",
+    "name": "suno-engineer",
+    "folder": "suno-engineer",
+    "description": "Constructs technical Suno style prompts for the current model family (v6, v6-wild, v6-mini), selects models and generation settings, and optimizes prompts. Use when creating or refining Suno prompts for track generation.",
+    "summaryKo": "Suno AI 최신 모델(v6 계열) 스타일 프롬프트 설계, 보컬·구조 태그([Verse], [Chorus], Performance Cues) 및 음원 품질 최적화 전문 스킬입니다.",
+    "source": "custom",
+    "plugin": null,
+    "category": "문서·파일·미디어",
+    "path": "C:/Users/sskjh/.gemini/config/skills/suno-engineer/SKILL.md",
+    "dirPath": "C:/Users/sskjh/.gemini/config/skills/suno-engineer",
+    "hasFrontmatter": true,
+    "hasScripts": false,
+    "hasReferences": true,
+    "issues": []
+  },
+  {
+    "id": "custom:suno_daily_english_mv",
+    "name": "suno-daily-english-mv",
+    "folder": "suno_daily_english_mv",
+    "description": "Suno AI 영어 신곡 작곡(남성 솔로 → 여성 솔로 → 남녀 혼성 듀엣 자동 로테이션), Playwright 기반 Suno.com 음원 자동 생성 및 다운로드, Gemini AI 한·영 이중 자막(.srt) 정밀 싱크, 1080p 뮤직비디오 렌더링, YouTube Studio 일일 자동 업로드까지 원클릭으로 실행하는 통합 자동화 스킬.",
+    "summaryKo": "영어 신곡 작곡(남성·여성·혼성 듀엣 자동 로테이션)부터 Suno 브라우저 음원 자동 생성, 한·영 이중 자막 MV 렌더링, 유튜브 일일 업로드까지 실행하는 자동화 스킬입니다.",
+    "source": "custom",
+    "plugin": null,
+    "category": "문서·파일·미디어",
+    "path": "C:/Users/sskjh/.gemini/config/skills/suno_daily_english_mv/SKILL.md",
+    "dirPath": "C:/Users/sskjh/.gemini/config/skills/suno_daily_english_mv",
+    "hasFrontmatter": true,
+    "hasScripts": true,
+    "hasReferences": false,
+    "issues": []
+  },
+  {
     "id": "custom:taste-skill",
     "name": "design-taste-frontend",
     "folder": "taste-skill",
